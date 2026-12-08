@@ -1,5 +1,6 @@
 ---
 title: "Cross-Category Information (CCI)"
+draft: true
 summary: "A novel statistical framework to quantify informative variance in cortical noise using manifold learning."
 tags:
   - Statistics

@@ -6,7 +6,7 @@ title: Pieter Barkema
 superuser: true
 
 # Role/position/tagline
-role: PhD Candidate in Cognitive Neuroscience
+role: Research scientist in human influence and AI evaluation
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -14,24 +14,24 @@ organizations:
   url: https://www.ucl.ac.uk/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests focuses on faulty Human and Machine Intelligence.
+bio: I study how people form beliefs and how conversations with AI can change them.
 
 # Interests to show in About widget
 
 interests:
-  - LLM Evals & Mech Interp
-  - Manipulation, confidence, hallucinations.
-  - Uncertainty Quantification
-  - Computational Neuroscience
+  - Persuasion and manipulation in AI conversations
+  - Evaluation awareness and strategic deception
+  - Human perception and uncertainty
+  - Experimental design and Bayesian modelling
 
 # Education to show in About widget
 education:
   courses:
   - course: PhD in Cognitive Neuroscience
     institution: University College London
-    year: 2026
+    year: December 2026
   - course: MSc in Neuroscience
-    institution: King's College London
+    institution: King’s College London
     year: 2021
   - course: BSc in Artificial Intelligence
     institution: Utrecht University
@@ -69,10 +69,10 @@ email: "pieter.barkema.22@ucl.ac.uk"
 highlight_name: true
 ---
 
-I am a **Brain & AI Scientist** at **University College London**, and a **Scientific Programmer** at Donders Institute. I am interested in how the Human Brain creates **Hallucinations** and learns **Uncertainty**, both huge problems in AI Safety. I want to leverage my unique perspective to help overcome these challenges. I currently lead two multi-year experimental brain scanning studies (7T fMRI and MEG) and one computational modelling study (**Deep Neural Networks**, **Bayesian Modelling**) to investigate how human neural networks create false beliefs (hallucination) and calculate uncertainty about its own internal states (introspection) - leading to multiple peer-reviewed articles and high-profile talks. I have professional experience evaluating and training LLMs at **Google Assistant**, and developed [PCNportal](https://pcnportal.dccn.nl/), a collaborative **open-source Machine Learning app** for big data brain analysis.
+I study how people form beliefs and how conversations with AI can change them. Through the **SPAR AI Fellowship**, I designed a new method for measuring whether language models are manipulative by testing for **Evaluation Awareness** without tipping them off. It combines a hill-climb of incrementally subtle **black-box tests** on model behaviour, with **linear probes** and J-lense validation. In my [BlueDot project](https://pieterbarkema.substack.com/p/cui-bono-researching-the-interaction), I extended the **APE benchmark** to test whether models behave deceptively when they recognise that they are being evaluated.
 
-Humans and LLMs are both interrogable black boxes. I want to use my scientific expertise to make LLMs become more accurate in their thinking, through experimental design, grounded evaluations and computational modelling of their internal representations. 
+I completed my PhD in cognitive neuroscience at University College London in December 2026. In my [PhD](https://doi.org/10.64898/2026.09.04.749457), I used visual illusions, **computational modelling** and high-resolution brain imaging to probe how a well-timed sound cue can trick the brain into believing something that is not real. My first-author paper on this work is under review at *Nature Communications*. Similarly, I now study how contextual cues shape what AI models believe, including whether they recognise when they’re being tested. In my PhD, I also [investigated](https://openreview.net/forum?id=grkaYiplZR) how the brain continually learns from experience and adapts to uncertain (OOD) environments - a major challenge in agentic AI. At the Donders Institute, I built [**PCNportal**](https://pcnportal.dccn.nl/), an online machine learning platform that lets researchers apply anomaly detection models to brain scans without writing code.
 
-Here is my [substack](https://pieterbarkema.substack.com/p/the-brain-breaks-it-in-post-what?r=3vbxq) on how my research relates to AI Safety and my current technical AIS [project](https://pieterbarkema.substack.com/publish/posts/detail/200466422?referrer=%2Fpublish%2Fposts%2Fpublished) on automating manipulation & persuasion research.
+I’m looking for full-time research roles in **human influence and AI evaluation**. If your team is working on how AI affects people&#39;s decisions and how to measure it, I’d be glad to [hear from you](mailto:pieter.barkema.22@ucl.ac.uk).
 
-{{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/Pieter_Barkema_CV_AISafety.pdf" "newtab" >}}resumé{{< /staticref >}}.
+{{< icon name="download" pack="fas" >}} Download my [CV](https://pieterbarkema.netlify.app/uploads/Pieter_Barkema_CV_AISafety.pdf).
